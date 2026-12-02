@@ -1331,6 +1331,16 @@ entries:
     version: 0.25.0
   intel-device-plugins-dsa:
   - apiVersion: v2
+    appVersion: 0.37.3
+    created: "2026-12-02T06:21:07.326271156Z"
+    description: A Helm chart for Intel DSA Device Plugin
+    digest: 3fabcd95b41d2214b41a435ec89582d084312a907123aad09602bcc87f0d8008
+    name: intel-device-plugins-dsa
+    type: application
+    urls:
+    - https://github.com/intel/helm-charts/releases/download/intel-device-plugins-dsa-0.37.3/intel-device-plugins-dsa-0.37.3.tgz
+    version: 0.37.3
+  - apiVersion: v2
     appVersion: 0.37.2
     created: "2026-11-27T11:43:44.632549987Z"
     description: A Helm chart for Intel DSA Device Plugin
@@ -1541,6 +1551,16 @@ entries:
     - https://github.com/intel/helm-charts/releases/download/intel-device-plugins-dsa-0.25.0/intel-device-plugins-dsa-0.25.0.tgz
     version: 0.25.0
   intel-device-plugins-gpu:
+  - apiVersion: v2
+    appVersion: 0.37.3
+    created: "2026-12-02T06:21:07.505348774Z"
+    description: A Helm chart for Intel GPU Device Plugin
+    digest: c9bc984e0a80f5cef10ef1ec4d8fc7151fa5d2ce3b35ab6138cf8a7339d132db
+    name: intel-device-plugins-gpu
+    type: application
+    urls:
+    - https://github.com/intel/helm-charts/releases/download/intel-device-plugins-gpu-0.37.3/intel-device-plugins-gpu-0.37.3.tgz
+    version: 0.37.3
   - apiVersion: v2
     appVersion: 0.37.2
     created: "2026-11-27T11:43:44.791551701Z"
@@ -1793,6 +1813,16 @@ entries:
     version: 0.24.1-helm.0
   intel-device-plugins-iaa:
   - apiVersion: v2
+    appVersion: 0.37.3
+    created: "2026-12-02T06:21:07.658351141Z"
+    description: A Helm chart for Intel IAA Device Plugin
+    digest: 7685191548dd7b23dac9f7339f5359161798a1e9160d733a4ab3f108f7bd2913
+    name: intel-device-plugins-iaa
+    type: application
+    urls:
+    - https://github.com/intel/helm-charts/releases/download/intel-device-plugins-iaa-0.37.3/intel-device-plugins-iaa-0.37.3.tgz
+    version: 0.37.3
+  - apiVersion: v2
     appVersion: 0.37.2
     created: "2026-11-27T11:43:44.939414669Z"
     description: A Helm chart for Intel IAA Device Plugin
@@ -2004,6 +2034,16 @@ entries:
     version: 0.25.0
   intel-device-plugins-npu:
   - apiVersion: v2
+    appVersion: 0.37.3
+    created: "2026-12-02T06:21:07.800928717Z"
+    description: A Helm chart for Intel NPU Device Plugin
+    digest: 52e804844010f08b033f472640001fe8a46e2c7664aad03564ecaa6f697f7fec
+    name: intel-device-plugins-npu
+    type: application
+    urls:
+    - https://github.com/intel/helm-charts/releases/download/intel-device-plugins-npu-0.37.3/intel-device-plugins-npu-0.37.3.tgz
+    version: 0.37.3
+  - apiVersion: v2
     appVersion: 0.37.2
     created: "2026-11-27T11:43:45.076423221Z"
     description: A Helm chart for Intel NPU Device Plugin
@@ -2074,6 +2114,16 @@ entries:
     - https://github.com/intel/helm-charts/releases/download/intel-device-plugins-npu-0.34.0/intel-device-plugins-npu-0.34.0.tgz
     version: 0.34.0
   intel-device-plugins-operator:
+  - apiVersion: v2
+    appVersion: 0.37.3
+    created: "2026-12-02T06:21:07.943727182Z"
+    description: A Helm chart for Intel Device Plugins Operator for Kubernetes
+    digest: d7537aa9f01fc5afdfb81ffa289104ce4352ede85eddd8596d2d4fe10290d03b
+    name: intel-device-plugins-operator
+    type: application
+    urls:
+    - https://github.com/intel/helm-charts/releases/download/intel-device-plugins-operator-0.37.3/intel-device-plugins-operator-0.37.3.tgz
+    version: 0.37.3
   - apiVersion: v2
     appVersion: 0.37.2
     created: "2026-11-27T11:43:45.229903995Z"
@@ -2326,6 +2376,16 @@ entries:
     version: 0.24.0
   intel-device-plugins-qat:
   - apiVersion: v2
+    appVersion: 0.37.3
+    created: "2026-12-02T06:21:08.095564253Z"
+    description: A Helm chart for Intel QAT Device Plugin
+    digest: 7c9da54681195a9a9f72b488cebab210303a5a7630e7b73266555c218254e793
+    name: intel-device-plugins-qat
+    type: application
+    urls:
+    - https://github.com/intel/helm-charts/releases/download/intel-device-plugins-qat-0.37.3/intel-device-plugins-qat-0.37.3.tgz
+    version: 0.37.3
+  - apiVersion: v2
     appVersion: 0.37.2
     created: "2026-11-27T11:43:45.376153096Z"
     description: A Helm chart for Intel QAT Device Plugin
@@ -2566,6 +2626,16 @@ entries:
     - https://github.com/intel/helm-charts/releases/download/intel-device-plugins-qat-0.24.0/intel-device-plugins-qat-0.24.0.tgz
     version: 0.24.0
   intel-device-plugins-sgx:
+  - apiVersion: v2
+    appVersion: 0.37.3
+    created: "2026-12-02T06:21:08.262287212Z"
+    description: A Helm chart for Intel SGX Device Plugin
+    digest: 8599617be182fc413f177c4e3390666a7d545efe606bf64d30303d462a0c32ef
+    name: intel-device-plugins-sgx
+    type: application
+    urls:
+    - https://github.com/intel/helm-charts/releases/download/intel-device-plugins-sgx-0.37.3/intel-device-plugins-sgx-0.37.3.tgz
+    version: 0.37.3
   - apiVersion: v2
     appVersion: 0.37.2
     created: "2026-11-27T11:43:45.528939535Z"
@@ -3479,4 +3549,4 @@ entries:
     urls:
     - https://github.com/intel/helm-charts/releases/download/vault-0.8.0/vault-0.8.0.tgz
     version: 0.8.0
-generated: "2026-11-27T11:43:45.531828413Z"
+generated: "2026-12-02T06:21:08.263057566Z"
