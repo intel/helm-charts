@@ -10,3 +10,5 @@
 /charts/sgx-device-plugin/ @mythi @poussa
 
 /charts/cpu-pinning-operator/  @kwisniewski98
+/charts/device-plugin-operator/  @mythi @tkatila
+/charts/*-device-plugin/  @mythi @tkatila
