@@ -4,5 +4,6 @@
 *                   @softwarerecipes @vagheshp
 
 # charts
+/charts/cpu-pinning-operator/  @kwisniewski98
 /charts/device-plugin-operator/  @mythi @tkatila
 /charts/*-device-plugin/  @mythi @tkatila
