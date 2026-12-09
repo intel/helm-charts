@@ -75,6 +75,40 @@ entries:
     urls:
     - https://github.com/intel/helm-charts/releases/download/consul-0.8.0/consul-0.8.0.tgz
     version: 0.8.0
+  cpu-pinning-operator:
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+    apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-09T14:14:02.735842696Z"
+    dependencies:
+    - condition: cert-manager.enabled
+      name: cert-manager
+      repository: https://charts.jetstack.io
+      version: v1.20.3
+    - condition: nri-resource-policy-balloons.enabled
+      name: nri-resource-policy-balloons
+      repository: https://containers.github.io/nri-plugins
+      version: v0.15.2
+    description: A Kubernetes operator that pins CPU cores for AI inference workloads
+      onto dedicated, NUMA-aware cpusets using NRI balloons
+    digest: 4aad75f2f3a4b0d16c1d9f83a57007f79ee840827a63f6ae282286e2e70c70b8
+    icon: data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTAiIGZpbGw9IiMwMDY4YjUiLz48ZyBmaWxsPSIjZmZmZmZmIj48cmVjdCB4PSIxMiIgeT0iMTIiIHdpZHRoPSIxNyIgaGVpZ2h0PSIxNyIgcng9IjMiLz48cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIxNyIgaGVpZ2h0PSIxNyIgcng9IjMiLz48cmVjdCB4PSIzNSIgeT0iMTIiIHdpZHRoPSIxNyIgaGVpZ2h0PSIxNyIgcng9IjMiIG9wYWNpdHk9IjAuNCIvPjxyZWN0IHg9IjEyIiB5PSIzNSIgd2lkdGg9IjE3IiBoZWlnaHQ9IjE3IiByeD0iMyIgb3BhY2l0eT0iMC40Ii8+PC9nPjwvc3ZnPg==
+    keywords:
+    - nri
+    - balloons
+    - cpu-pinning
+    - kubernetes
+    - operator
+    maintainers:
+    - name: Intel Corporation
+    name: cpu-pinning-operator
+    sources:
+    - https://github.com/intel/cpu-pinning-operator
+    type: application
+    urls:
+    - https://github.com/intel/helm-charts/releases/download/cpu-pinning-operator-1.0.0/cpu-pinning-operator-1.0.0.tgz
+    version: 1.0.0
   evam:
   - apiVersion: v2
     appVersion: 0.7.2
@@ -3549,4 +3583,4 @@ entries:
     urls:
     - https://github.com/intel/helm-charts/releases/download/vault-0.8.0/vault-0.8.0.tgz
     version: 0.8.0
-generated: "2026-12-02T06:21:08.263057566Z"
+generated: "2026-12-09T14:14:02.736229447Z"
